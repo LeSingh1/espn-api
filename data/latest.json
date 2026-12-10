@@ -1,259 +1,70 @@
 {
-  "date": "20261208",
+  "date": "20261209",
   "sports": {
-    "nba": [
-      {
-        "id": "401937079",
-        "name": "Boston Celtics at Atlanta Hawks",
-        "shortName": "BOS @ ATL",
-        "date": "2026-12-09T00:00Z",
-        "state": "pre",
-        "status": "12/8 - 7:00 PM EST",
-        "completed": false,
-        "home": {
-          "id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Hawks",
-          "score": "0"
-        },
-        "away": {
-          "id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401937080",
-        "name": "San Antonio Spurs at Memphis Grizzlies",
-        "shortName": "SA @ MEM",
-        "date": "2026-12-09T02:30Z",
-        "state": "pre",
-        "status": "12/8 - 9:30 PM EST",
-        "completed": false,
-        "home": {
-          "id": "29",
-          "abbr": "MEM",
-          "name": "Memphis Grizzlies",
-          "score": "0"
-        },
-        "away": {
-          "id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs",
-          "score": "0"
-        }
-      }
-    ],
     "nhl": [
       {
-        "id": "401892881",
-        "name": "Vegas Golden Knights at Montreal Canadiens",
-        "shortName": "VGK @ MTL",
-        "date": "2026-12-09T00:00Z",
-        "state": "pre",
-        "status": "12/8 - 7:00 PM EST",
-        "completed": false,
+        "id": "401892891",
+        "name": "Detroit Red Wings at New Jersey Devils",
+        "shortName": "DET @ NJ",
+        "date": "2026-12-10T00:00Z",
+        "state": "post",
+        "status": "Final",
+        "completed": true,
         "home": {
-          "id": "10",
-          "abbr": "MTL",
-          "name": "Montreal Canadiens",
-          "score": "0"
+          "id": "11",
+          "abbr": "NJ",
+          "name": "New Jersey Devils",
+          "score": "7",
+          "winner": true
         },
         "away": {
-          "id": "37",
-          "abbr": "VGK",
-          "name": "Vegas Golden Knights",
+          "id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings",
+          "score": "1",
+          "winner": false
+        }
+      },
+      {
+        "id": "401892892",
+        "name": "Toronto Maple Leafs at Dallas Stars",
+        "shortName": "TOR @ DAL",
+        "date": "2026-12-10T00:30Z",
+        "state": "in",
+        "status": "4:59 - 3rd",
+        "completed": false,
+        "home": {
+          "id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars",
+          "score": "3"
+        },
+        "away": {
+          "id": "21",
+          "abbr": "TOR",
+          "name": "Toronto Maple Leafs",
           "score": "0"
         }
       },
       {
-        "id": "401892882",
-        "name": "Anaheim Ducks at Ottawa Senators",
-        "shortName": "ANA @ OTT",
-        "date": "2026-12-09T00:00Z",
-        "state": "pre",
-        "status": "12/8 - 7:00 PM EST",
+        "id": "401892893",
+        "name": "San Jose Sharks at Los Angeles Kings",
+        "shortName": "SJ @ LA",
+        "date": "2026-12-10T02:30Z",
+        "state": "in",
+        "status": "14:57 - 1st",
         "completed": false,
         "home": {
-          "id": "14",
-          "abbr": "OTT",
-          "name": "Ottawa Senators",
+          "id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings",
           "score": "0"
         },
         "away": {
-          "id": "25",
-          "abbr": "ANA",
-          "name": "Anaheim Ducks",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892883",
-        "name": "Boston Bruins at Florida Panthers",
-        "shortName": "BOS @ FLA",
-        "date": "2026-12-09T00:00Z",
-        "state": "pre",
-        "status": "12/8 - 7:00 PM EST",
-        "completed": false,
-        "home": {
-          "id": "26",
-          "abbr": "FLA",
-          "name": "Florida Panthers",
-          "score": "0"
-        },
-        "away": {
-          "id": "1",
-          "abbr": "BOS",
-          "name": "Boston Bruins",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892885",
-        "name": "New York Rangers at Carolina Hurricanes",
-        "shortName": "NYR @ CAR",
-        "date": "2026-12-09T00:00Z",
-        "state": "pre",
-        "status": "12/8 - 7:00 PM EST",
-        "completed": false,
-        "home": {
-          "id": "7",
-          "abbr": "CAR",
-          "name": "Carolina Hurricanes",
-          "score": "0"
-        },
-        "away": {
-          "id": "13",
-          "abbr": "NYR",
-          "name": "New York Rangers",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892887",
-        "name": "Philadelphia Flyers at Winnipeg Jets",
-        "shortName": "PHI @ WPG",
-        "date": "2026-12-09T00:00Z",
-        "state": "pre",
-        "status": "12/8 - 7:00 PM EST",
-        "completed": false,
-        "home": {
-          "id": "28",
-          "abbr": "WPG",
-          "name": "Winnipeg Jets",
-          "score": "0"
-        },
-        "away": {
-          "id": "15",
-          "abbr": "PHI",
-          "name": "Philadelphia Flyers",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892884",
-        "name": "Chicago Blackhawks at Pittsburgh Penguins",
-        "shortName": "CHI @ PIT",
-        "date": "2026-12-09T00:30Z",
-        "state": "pre",
-        "status": "12/8 - 7:30 PM EST",
-        "completed": false,
-        "home": {
-          "id": "16",
-          "abbr": "PIT",
-          "name": "Pittsburgh Penguins",
-          "score": "0"
-        },
-        "away": {
-          "id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Blackhawks",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892886",
-        "name": "Colorado Avalanche at St. Louis Blues",
-        "shortName": "COL @ STL",
-        "date": "2026-12-09T01:00Z",
-        "state": "pre",
-        "status": "12/8 - 8:00 PM EST",
-        "completed": false,
-        "home": {
-          "id": "19",
-          "abbr": "STL",
-          "name": "St. Louis Blues",
-          "score": "0"
-        },
-        "away": {
-          "id": "17",
-          "abbr": "COL",
-          "name": "Colorado Avalanche",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892888",
-        "name": "Nashville Predators at Calgary Flames",
-        "shortName": "NSH @ CGY",
-        "date": "2026-12-09T01:00Z",
-        "state": "pre",
-        "status": "12/8 - 8:00 PM EST",
-        "completed": false,
-        "home": {
-          "id": "3",
-          "abbr": "CGY",
-          "name": "Calgary Flames",
-          "score": "0"
-        },
-        "away": {
-          "id": "27",
-          "abbr": "NSH",
-          "name": "Nashville Predators",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892889",
-        "name": "Edmonton Oilers at Minnesota Wild",
-        "shortName": "EDM @ MIN",
-        "date": "2026-12-09T01:00Z",
-        "state": "pre",
-        "status": "12/8 - 8:00 PM EST",
-        "completed": false,
-        "home": {
-          "id": "30",
-          "abbr": "MIN",
-          "name": "Minnesota Wild",
-          "score": "0"
-        },
-        "away": {
-          "id": "6",
-          "abbr": "EDM",
-          "name": "Edmonton Oilers",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401892890",
-        "name": "Seattle Kraken at San Jose Sharks",
-        "shortName": "SEA @ SJ",
-        "date": "2026-12-09T03:00Z",
-        "state": "pre",
-        "status": "12/8 - 10:00 PM EST",
-        "completed": false,
-        "home": {
           "id": "18",
           "abbr": "SJ",
           "name": "San Jose Sharks",
-          "score": "0"
-        },
-        "away": {
-          "id": "124292",
-          "abbr": "SEA",
-          "name": "Seattle Kraken",
-          "score": "0"
+          "score": "1"
         }
       }
     ]
