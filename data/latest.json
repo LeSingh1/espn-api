@@ -1,70 +1,112 @@
 {
-  "date": "20261209",
+  "date": "20261211",
   "sports": {
-    "nhl": [
+    "nba": [
       {
-        "id": "401892891",
-        "name": "Detroit Red Wings at New Jersey Devils",
-        "shortName": "DET @ NJ",
-        "date": "2026-12-10T00:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
+        "id": "401909456",
+        "name": "San Antonio Spurs at Boston Celtics",
+        "shortName": "SA VS BOS",
+        "date": "2026-12-12T01:00Z",
+        "state": "pre",
+        "status": "12/11 - 8:00 PM EST",
+        "completed": false,
         "home": {
-          "id": "11",
-          "abbr": "NJ",
-          "name": "New Jersey Devils",
-          "score": "7",
-          "winner": true
+          "id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics",
+          "score": "0"
         },
         "away": {
+          "id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs",
+          "score": "0"
+        }
+      }
+    ],
+    "nhl": [
+      {
+        "id": "401892905",
+        "name": "New York Rangers at Detroit Red Wings",
+        "shortName": "NYR @ DET",
+        "date": "2026-12-12T00:00Z",
+        "state": "pre",
+        "status": "12/11 - 7:00 PM EST",
+        "completed": false,
+        "home": {
           "id": "5",
           "abbr": "DET",
           "name": "Detroit Red Wings",
-          "score": "1",
-          "winner": false
-        }
-      },
-      {
-        "id": "401892892",
-        "name": "Toronto Maple Leafs at Dallas Stars",
-        "shortName": "TOR @ DAL",
-        "date": "2026-12-10T00:30Z",
-        "state": "in",
-        "status": "4:59 - 3rd",
-        "completed": false,
-        "home": {
-          "id": "9",
-          "abbr": "DAL",
-          "name": "Dallas Stars",
-          "score": "3"
+          "score": "0"
         },
         "away": {
-          "id": "21",
-          "abbr": "TOR",
-          "name": "Toronto Maple Leafs",
+          "id": "13",
+          "abbr": "NYR",
+          "name": "New York Rangers",
           "score": "0"
         }
       },
       {
-        "id": "401892893",
-        "name": "San Jose Sharks at Los Angeles Kings",
-        "shortName": "SJ @ LA",
-        "date": "2026-12-10T02:30Z",
-        "state": "in",
-        "status": "14:57 - 1st",
+        "id": "401892906",
+        "name": "Calgary Flames at Philadelphia Flyers",
+        "shortName": "CGY @ PHI",
+        "date": "2026-12-12T00:00Z",
+        "state": "pre",
+        "status": "12/11 - 7:00 PM EST",
         "completed": false,
         "home": {
+          "id": "15",
+          "abbr": "PHI",
+          "name": "Philadelphia Flyers",
+          "score": "0"
+        },
+        "away": {
+          "id": "3",
+          "abbr": "CGY",
+          "name": "Calgary Flames",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892907",
+        "name": "New York Islanders at Carolina Hurricanes",
+        "shortName": "NYI @ CAR",
+        "date": "2026-12-12T00:00Z",
+        "state": "pre",
+        "status": "12/11 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "7",
+          "abbr": "CAR",
+          "name": "Carolina Hurricanes",
+          "score": "0"
+        },
+        "away": {
+          "id": "12",
+          "abbr": "NYI",
+          "name": "New York Islanders",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892908",
+        "name": "Los Angeles Kings at San Jose Sharks",
+        "shortName": "LA @ SJ",
+        "date": "2026-12-12T03:00Z",
+        "state": "pre",
+        "status": "12/11 - 10:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks",
+          "score": "0"
+        },
+        "away": {
           "id": "8",
           "abbr": "LA",
           "name": "Los Angeles Kings",
           "score": "0"
-        },
-        "away": {
-          "id": "18",
-          "abbr": "SJ",
-          "name": "San Jose Sharks",
-          "score": "1"
         }
       }
     ]
