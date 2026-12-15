@@ -1,532 +1,280 @@
 {
-  "date": "20261213",
+  "date": "20261215",
   "sports": {
     "nba": [
       {
-        "id": "401910098",
-        "name": "Boston Celtics at Brooklyn Nets",
-        "shortName": "BOS @ BKN",
-        "date": "2026-12-13T20:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "17",
-          "abbr": "BKN",
-          "name": "Brooklyn Nets",
-          "score": "105",
-          "winner": false
-        },
-        "away": {
-          "id": "2",
-          "abbr": "BOS",
-          "name": "Boston Celtics",
-          "score": "115",
-          "winner": true
-        }
-      },
-      {
-        "id": "401910099",
-        "name": "Toronto Raptors at Oklahoma City Thunder",
-        "shortName": "TOR @ OKC",
-        "date": "2026-12-13T20:30Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "25",
-          "abbr": "OKC",
-          "name": "Oklahoma City Thunder",
-          "score": "116",
-          "winner": true
-        },
-        "away": {
-          "id": "28",
-          "abbr": "TOR",
-          "name": "Toronto Raptors",
-          "score": "110",
-          "winner": false
-        }
-      },
-      {
-        "id": "401910100",
-        "name": "Detroit Pistons at Indiana Pacers",
-        "shortName": "DET @ IND",
-        "date": "2026-12-13T22:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "11",
-          "abbr": "IND",
-          "name": "Indiana Pacers",
-          "score": "122",
-          "winner": true
-        },
-        "away": {
-          "id": "8",
-          "abbr": "DET",
-          "name": "Detroit Pistons",
-          "score": "108",
-          "winner": false
-        }
-      },
-      {
-        "id": "401910101",
-        "name": "Houston Rockets at Chicago Bulls",
-        "shortName": "HOU @ CHI",
-        "date": "2026-12-13T23:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Bulls",
-          "score": "115",
-          "winner": true
-        },
-        "away": {
-          "id": "10",
-          "abbr": "HOU",
-          "name": "Houston Rockets",
-          "score": "107",
-          "winner": false
-        }
-      },
-      {
-        "id": "401910102",
-        "name": "LA Clippers at San Antonio Spurs",
-        "shortName": "LAC @ SA",
-        "date": "2026-12-14T00:00Z",
-        "state": "post",
-        "status": "Final/OT",
-        "completed": true,
-        "home": {
-          "id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs",
-          "score": "111",
-          "winner": true
-        },
-        "away": {
-          "id": "12",
-          "abbr": "LAC",
-          "name": "LA Clippers",
-          "score": "106",
-          "winner": false
-        }
-      },
-      {
-        "id": "401910103",
-        "name": "New Orleans Pelicans at Sacramento Kings",
-        "shortName": "NO @ SAC",
-        "date": "2026-12-14T02:00Z",
-        "state": "in",
-        "status": "2:39 - 3rd",
+        "id": "401910115",
+        "name": "San Antonio Spurs at Cleveland Cavaliers",
+        "shortName": "SA @ CLE",
+        "date": "2026-12-16T01:00Z",
+        "state": "pre",
+        "status": "12/15 - 8:00 PM EST",
         "completed": false,
-        "home": {
-          "id": "23",
-          "abbr": "SAC",
-          "name": "Sacramento Kings",
-          "score": "75"
-        },
-        "away": {
-          "id": "3",
-          "abbr": "NO",
-          "name": "New Orleans Pelicans",
-          "score": "87"
-        }
-      }
-    ],
-    "nfl": [
-      {
-        "id": "401873122",
-        "name": "Buffalo Bills at Green Bay Packers",
-        "shortName": "BUF @ GB",
-        "date": "2026-12-14T01:20Z",
-        "state": "in",
-        "status": "3:15 - 3rd",
-        "completed": false,
-        "home": {
-          "id": "9",
-          "abbr": "GB",
-          "name": "Green Bay Packers",
-          "score": "30"
-        },
-        "away": {
-          "id": "2",
-          "abbr": "BUF",
-          "name": "Buffalo Bills",
-          "score": "20"
-        }
-      },
-      {
-        "id": "401873119",
-        "name": "Kansas City Chiefs at Cincinnati Bengals",
-        "shortName": "KC @ CIN",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "4",
-          "abbr": "CIN",
-          "name": "Cincinnati Bengals",
-          "score": "30",
-          "winner": true
-        },
-        "away": {
-          "id": "12",
-          "abbr": "KC",
-          "name": "Kansas City Chiefs",
-          "score": "20",
-          "winner": false
-        }
-      },
-      {
-        "id": "401873110",
-        "name": "Atlanta Falcons at Cleveland Browns",
-        "shortName": "ATL @ CLE",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
         "home": {
           "id": "5",
           "abbr": "CLE",
-          "name": "Cleveland Browns",
-          "score": "27",
-          "winner": true
+          "name": "Cleveland Cavaliers",
+          "score": "0"
         },
         "away": {
-          "id": "1",
-          "abbr": "ATL",
-          "name": "Atlanta Falcons",
-          "score": "13",
-          "winner": false
+          "id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs",
+          "score": "0"
         }
       },
       {
-        "id": "401873117",
-        "name": "Tennessee Titans at Detroit Lions",
-        "shortName": "TEN @ DET",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
+        "id": "401910116",
+        "name": "Denver Nuggets at Portland Trail Blazers",
+        "shortName": "DEN @ POR",
+        "date": "2026-12-16T04:00Z",
+        "state": "pre",
+        "status": "12/15 - 11:00 PM EST",
+        "completed": false,
         "home": {
-          "id": "8",
-          "abbr": "DET",
-          "name": "Detroit Lions",
-          "score": "31",
-          "winner": true
-        },
-        "away": {
-          "id": "10",
-          "abbr": "TEN",
-          "name": "Tennessee Titans",
-          "score": "24",
-          "winner": false
-        }
-      },
-      {
-        "id": "401873111",
-        "name": "Chicago Bears at Miami Dolphins",
-        "shortName": "CHI @ MIA",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "15",
-          "abbr": "MIA",
-          "name": "Miami Dolphins",
-          "score": "23",
-          "winner": false
-        },
-        "away": {
-          "id": "3",
-          "abbr": "CHI",
-          "name": "Chicago Bears",
-          "score": "29",
-          "winner": true
-        }
-      },
-      {
-        "id": "401873112",
-        "name": "Denver Broncos at New York Jets",
-        "shortName": "DEN @ NYJ",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "20",
-          "abbr": "NYJ",
-          "name": "New York Jets",
-          "score": "22",
-          "winner": false
+          "id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers",
+          "score": "0"
         },
         "away": {
           "id": "7",
           "abbr": "DEN",
-          "name": "Denver Broncos",
-          "score": "24",
-          "winner": true
-        }
-      },
-      {
-        "id": "401873114",
-        "name": "Indianapolis Colts at Philadelphia Eagles",
-        "shortName": "IND @ PHI",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles",
-          "score": "0",
-          "winner": false
-        },
-        "away": {
-          "id": "11",
-          "abbr": "IND",
-          "name": "Indianapolis Colts",
-          "score": "27",
-          "winner": true
-        }
-      },
-      {
-        "id": "401873113",
-        "name": "Houston Texans at Washington Commanders",
-        "shortName": "HOU @ WSH",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final/OT",
-        "completed": true,
-        "home": {
-          "id": "28",
-          "abbr": "WSH",
-          "name": "Washington Commanders",
-          "score": "22",
-          "winner": true
-        },
-        "away": {
-          "id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans",
-          "score": "19",
-          "winner": false
-        }
-      },
-      {
-        "id": "401873115",
-        "name": "New Orleans Saints at Carolina Panthers",
-        "shortName": "NO @ CAR",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "29",
-          "abbr": "CAR",
-          "name": "Carolina Panthers",
-          "score": "52",
-          "winner": true
-        },
-        "away": {
-          "id": "18",
-          "abbr": "NO",
-          "name": "New Orleans Saints",
-          "score": "35",
-          "winner": false
-        }
-      },
-      {
-        "id": "401873116",
-        "name": "Tampa Bay Buccaneers at Baltimore Ravens",
-        "shortName": "TB @ BAL",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "33",
-          "abbr": "BAL",
-          "name": "Baltimore Ravens",
-          "score": "32",
-          "winner": false
-        },
-        "away": {
-          "id": "27",
-          "abbr": "TB",
-          "name": "Tampa Bay Buccaneers",
-          "score": "33",
-          "winner": true
-        }
-      },
-      {
-        "id": "401873118",
-        "name": "Los Angeles Chargers at Las Vegas Raiders",
-        "shortName": "LAC @ LV",
-        "date": "2026-12-13T21:05Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "13",
-          "abbr": "LV",
-          "name": "Las Vegas Raiders",
-          "score": "18",
-          "winner": false
-        },
-        "away": {
-          "id": "24",
-          "abbr": "LAC",
-          "name": "Los Angeles Chargers",
-          "score": "41",
-          "winner": true
-        }
-      },
-      {
-        "id": "401873120",
-        "name": "Los Angeles Rams at San Francisco 49ers",
-        "shortName": "LAR @ SF",
-        "date": "2026-12-13T21:25Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "25",
-          "abbr": "SF",
-          "name": "San Francisco 49ers",
-          "score": "27",
-          "winner": true
-        },
-        "away": {
-          "id": "14",
-          "abbr": "LAR",
-          "name": "Los Angeles Rams",
-          "score": "12",
-          "winner": false
-        }
-      },
-      {
-        "id": "401873121",
-        "name": "New York Giants at Seattle Seahawks",
-        "shortName": "NYG @ SEA",
-        "date": "2026-12-13T21:25Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "26",
-          "abbr": "SEA",
-          "name": "Seattle Seahawks",
-          "score": "38",
-          "winner": true
-        },
-        "away": {
-          "id": "19",
-          "abbr": "NYG",
-          "name": "New York Giants",
-          "score": "10",
-          "winner": false
+          "name": "Denver Nuggets",
+          "score": "0"
         }
       }
     ],
     "nhl": [
       {
-        "id": "401892922",
-        "name": "Boston Bruins at Carolina Hurricanes",
-        "shortName": "BOS @ CAR",
-        "date": "2026-12-13T18:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
+        "id": "401892931",
+        "name": "Florida Panthers at Boston Bruins",
+        "shortName": "FLA @ BOS",
+        "date": "2026-12-16T00:00Z",
+        "state": "pre",
+        "status": "12/15 - 7:00 PM EST",
+        "completed": false,
         "home": {
-          "id": "7",
-          "abbr": "CAR",
-          "name": "Carolina Hurricanes",
-          "score": "4",
-          "winner": true
-        },
-        "away": {
           "id": "1",
           "abbr": "BOS",
           "name": "Boston Bruins",
-          "score": "1",
-          "winner": false
+          "score": "0"
+        },
+        "away": {
+          "id": "26",
+          "abbr": "FLA",
+          "name": "Florida Panthers",
+          "score": "0"
         }
       },
       {
-        "id": "401892923",
-        "name": "Columbus Blue Jackets at New York Rangers",
-        "shortName": "CBJ @ NYR",
-        "date": "2026-12-13T23:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
+        "id": "401892932",
+        "name": "Calgary Flames at Buffalo Sabres",
+        "shortName": "CGY @ BUF",
+        "date": "2026-12-16T00:00Z",
+        "state": "pre",
+        "status": "12/15 - 7:00 PM EST",
+        "completed": false,
         "home": {
+          "id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Sabres",
+          "score": "0"
+        },
+        "away": {
+          "id": "3",
+          "abbr": "CGY",
+          "name": "Calgary Flames",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892934",
+        "name": "New York Rangers at New Jersey Devils",
+        "shortName": "NYR @ NJ",
+        "date": "2026-12-16T00:00Z",
+        "state": "pre",
+        "status": "12/15 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "11",
+          "abbr": "NJ",
+          "name": "New Jersey Devils",
+          "score": "0"
+        },
+        "away": {
           "id": "13",
           "abbr": "NYR",
           "name": "New York Rangers",
-          "score": "2",
-          "winner": true
-        },
-        "away": {
-          "id": "29",
-          "abbr": "CBJ",
-          "name": "Columbus Blue Jackets",
-          "score": "1",
-          "winner": false
+          "score": "0"
         }
       },
       {
-        "id": "401892924",
-        "name": "Anaheim Ducks at Toronto Maple Leafs",
-        "shortName": "ANA @ TOR",
-        "date": "2026-12-14T00:00Z",
-        "state": "post",
-        "status": "Final",
-        "completed": true,
-        "home": {
-          "id": "21",
-          "abbr": "TOR",
-          "name": "Toronto Maple Leafs",
-          "score": "3",
-          "winner": false
-        },
-        "away": {
-          "id": "25",
-          "abbr": "ANA",
-          "name": "Anaheim Ducks",
-          "score": "4",
-          "winner": true
-        }
-      },
-      {
-        "id": "401892925",
-        "name": "Tampa Bay Lightning at St. Louis Blues",
-        "shortName": "TB @ STL",
-        "date": "2026-12-14T01:00Z",
-        "state": "in",
-        "status": "2:03 - 3rd",
+        "id": "401892935",
+        "name": "Tampa Bay Lightning at Pittsburgh Penguins",
+        "shortName": "TB @ PIT",
+        "date": "2026-12-16T00:00Z",
+        "state": "pre",
+        "status": "12/15 - 7:00 PM EST",
         "completed": false,
         "home": {
-          "id": "19",
-          "abbr": "STL",
-          "name": "St. Louis Blues",
-          "score": "2"
+          "id": "16",
+          "abbr": "PIT",
+          "name": "Pittsburgh Penguins",
+          "score": "0"
         },
         "away": {
           "id": "20",
           "abbr": "TB",
           "name": "Tampa Bay Lightning",
-          "score": "7"
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892936",
+        "name": "Carolina Hurricanes at Columbus Blue Jackets",
+        "shortName": "CAR @ CBJ",
+        "date": "2026-12-16T00:00Z",
+        "state": "pre",
+        "status": "12/15 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "29",
+          "abbr": "CBJ",
+          "name": "Columbus Blue Jackets",
+          "score": "0"
+        },
+        "away": {
+          "id": "7",
+          "abbr": "CAR",
+          "name": "Carolina Hurricanes",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892933",
+        "name": "Los Angeles Kings at Detroit Red Wings",
+        "shortName": "LA @ DET",
+        "date": "2026-12-16T00:30Z",
+        "state": "pre",
+        "status": "12/15 - 7:30 PM EST",
+        "completed": false,
+        "home": {
+          "id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings",
+          "score": "0"
+        },
+        "away": {
+          "id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892937",
+        "name": "Winnipeg Jets at St. Louis Blues",
+        "shortName": "WPG @ STL",
+        "date": "2026-12-16T01:00Z",
+        "state": "pre",
+        "status": "12/15 - 8:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues",
+          "score": "0"
+        },
+        "away": {
+          "id": "28",
+          "abbr": "WPG",
+          "name": "Winnipeg Jets",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892938",
+        "name": "Seattle Kraken at Nashville Predators",
+        "shortName": "SEA @ NSH",
+        "date": "2026-12-16T01:00Z",
+        "state": "pre",
+        "status": "12/15 - 8:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators",
+          "score": "0"
+        },
+        "away": {
+          "id": "124292",
+          "abbr": "SEA",
+          "name": "Seattle Kraken",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892939",
+        "name": "Toronto Maple Leafs at Minnesota Wild",
+        "shortName": "TOR @ MIN",
+        "date": "2026-12-16T01:00Z",
+        "state": "pre",
+        "status": "12/15 - 8:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "30",
+          "abbr": "MIN",
+          "name": "Minnesota Wild",
+          "score": "0"
+        },
+        "away": {
+          "id": "21",
+          "abbr": "TOR",
+          "name": "Toronto Maple Leafs",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892940",
+        "name": "New York Islanders at Utah Mammoth",
+        "shortName": "NYI @ UTA",
+        "date": "2026-12-16T02:00Z",
+        "state": "pre",
+        "status": "12/15 - 9:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "129764",
+          "abbr": "UTA",
+          "name": "Utah Mammoth",
+          "score": "0"
+        },
+        "away": {
+          "id": "12",
+          "abbr": "NYI",
+          "name": "New York Islanders",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401892941",
+        "name": "Washington Capitals at Dallas Stars",
+        "shortName": "WSH @ DAL",
+        "date": "2026-12-16T02:30Z",
+        "state": "pre",
+        "status": "12/15 - 9:30 PM EST",
+        "completed": false,
+        "home": {
+          "id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars",
+          "score": "0"
+        },
+        "away": {
+          "id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals",
+          "score": "0"
         }
       }
     ]
