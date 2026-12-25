@@ -1,25 +1,174 @@
 {
-  "date": "20261224",
+  "date": "20261225",
   "sports": {
-    "nfl": [
+    "nba": [
       {
-        "id": "401873140",
-        "name": "Houston Texans at Philadelphia Eagles",
-        "shortName": "HOU @ PHI",
-        "date": "2026-12-25T01:15Z",
-        "state": "pre",
-        "status": "12/24 - 8:15 PM EST",
+        "id": "401909097",
+        "name": "San Antonio Spurs at New York Knicks",
+        "shortName": "SA @ NY",
+        "date": "2026-12-25T17:00Z",
+        "state": "in",
+        "status": "7:09 - 3rd",
         "completed": false,
         "home": {
-          "id": "21",
-          "abbr": "PHI",
-          "name": "Philadelphia Eagles",
+          "id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks",
+          "score": "51"
+        },
+        "away": {
+          "id": "24",
+          "abbr": "SA",
+          "name": "San Antonio Spurs",
+          "score": "59"
+        }
+      },
+      {
+        "id": "401909098",
+        "name": "Miami Heat at Boston Celtics",
+        "shortName": "MIA @ BOS",
+        "date": "2026-12-25T19:30Z",
+        "state": "pre",
+        "status": "12/25 - 2:30 PM EST",
+        "completed": false,
+        "home": {
+          "id": "2",
+          "abbr": "BOS",
+          "name": "Boston Celtics",
           "score": "0"
         },
         "away": {
-          "id": "34",
-          "abbr": "HOU",
-          "name": "Houston Texans",
+          "id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401909099",
+        "name": "Philadelphia 76ers at Los Angeles Lakers",
+        "shortName": "PHI @ LAL",
+        "date": "2026-12-25T22:00Z",
+        "state": "pre",
+        "status": "12/25 - 5:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers",
+          "score": "0"
+        },
+        "away": {
+          "id": "20",
+          "abbr": "PHI",
+          "name": "Philadelphia 76ers",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401909100",
+        "name": "Oklahoma City Thunder at Minnesota Timberwolves",
+        "shortName": "OKC @ MIN",
+        "date": "2026-12-26T01:00Z",
+        "state": "pre",
+        "status": "12/25 - 8:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves",
+          "score": "0"
+        },
+        "away": {
+          "id": "25",
+          "abbr": "OKC",
+          "name": "Oklahoma City Thunder",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401909101",
+        "name": "Denver Nuggets at Golden State Warriors",
+        "shortName": "DEN @ GS",
+        "date": "2026-12-26T03:30Z",
+        "state": "pre",
+        "status": "12/25 - 10:30 PM EST",
+        "completed": false,
+        "home": {
+          "id": "9",
+          "abbr": "GS",
+          "name": "Golden State Warriors",
+          "score": "0"
+        },
+        "away": {
+          "id": "7",
+          "abbr": "DEN",
+          "name": "Denver Nuggets",
+          "score": "0"
+        }
+      }
+    ],
+    "nfl": [
+      {
+        "id": "401873141",
+        "name": "Green Bay Packers at Chicago Bears",
+        "shortName": "GB @ CHI",
+        "date": "2026-12-25T18:00Z",
+        "state": "in",
+        "status": "15:00 - 2nd",
+        "completed": false,
+        "home": {
+          "id": "3",
+          "abbr": "CHI",
+          "name": "Chicago Bears",
+          "score": "7"
+        },
+        "away": {
+          "id": "9",
+          "abbr": "GB",
+          "name": "Green Bay Packers",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401873142",
+        "name": "Buffalo Bills at Denver Broncos",
+        "shortName": "BUF @ DEN",
+        "date": "2026-12-25T21:30Z",
+        "state": "pre",
+        "status": "12/25 - 4:30 PM EST",
+        "completed": false,
+        "home": {
+          "id": "7",
+          "abbr": "DEN",
+          "name": "Denver Broncos",
+          "score": "0"
+        },
+        "away": {
+          "id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Bills",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401873143",
+        "name": "Los Angeles Rams at Seattle Seahawks",
+        "shortName": "LAR @ SEA",
+        "date": "2026-12-26T01:15Z",
+        "state": "pre",
+        "status": "12/25 - 8:15 PM EST",
+        "completed": false,
+        "home": {
+          "id": "26",
+          "abbr": "SEA",
+          "name": "Seattle Seahawks",
+          "score": "0"
+        },
+        "away": {
+          "id": "14",
+          "abbr": "LAR",
+          "name": "Los Angeles Rams",
           "score": "0"
         }
       }
