@@ -1,103 +1,103 @@
 {
-  "date": "20270101",
+  "date": "20270102",
   "sports": {
     "nba": [
       {
-        "id": "401910235",
-        "name": "San Antonio Spurs at Washington Wizards",
-        "shortName": "SA @ WSH",
-        "date": "2027-01-01T22:00Z",
-        "state": "pre",
-        "status": "1/1 - 5:00 PM EST",
+        "id": "401910241",
+        "name": "Cleveland Cavaliers at Charlotte Hornets",
+        "shortName": "CLE @ CHA",
+        "date": "2027-01-02T18:00Z",
+        "state": "in",
+        "status": "4:34 - 1st",
         "completed": false,
         "home": {
-          "id": "27",
-          "abbr": "WSH",
-          "name": "Washington Wizards",
+          "id": "30",
+          "abbr": "CHA",
+          "name": "Charlotte Hornets",
+          "score": "17"
+        },
+        "away": {
+          "id": "5",
+          "abbr": "CLE",
+          "name": "Cleveland Cavaliers",
+          "score": "12"
+        }
+      },
+      {
+        "id": "401910242",
+        "name": "New York Knicks at Denver Nuggets",
+        "shortName": "NY @ DEN",
+        "date": "2027-01-02T22:00Z",
+        "state": "pre",
+        "status": "1/2 - 5:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "7",
+          "abbr": "DEN",
+          "name": "Denver Nuggets",
           "score": "0"
         },
         "away": {
-          "id": "24",
-          "abbr": "SA",
-          "name": "San Antonio Spurs",
+          "id": "18",
+          "abbr": "NY",
+          "name": "New York Knicks",
           "score": "0"
         }
       },
       {
-        "id": "401910236",
-        "name": "Orlando Magic at Detroit Pistons",
-        "shortName": "ORL @ DET",
-        "date": "2027-01-02T00:30Z",
+        "id": "401910243",
+        "name": "Minnesota Timberwolves at Indiana Pacers",
+        "shortName": "MIN @ IND",
+        "date": "2027-01-03T00:00Z",
         "state": "pre",
-        "status": "1/1 - 7:30 PM EST",
+        "status": "1/2 - 7:00 PM EST",
         "completed": false,
         "home": {
-          "id": "8",
-          "abbr": "DET",
-          "name": "Detroit Pistons",
+          "id": "11",
+          "abbr": "IND",
+          "name": "Indiana Pacers",
           "score": "0"
         },
         "away": {
-          "id": "19",
-          "abbr": "ORL",
-          "name": "Orlando Magic",
+          "id": "16",
+          "abbr": "MIN",
+          "name": "Minnesota Timberwolves",
           "score": "0"
         }
       },
       {
-        "id": "401910237",
-        "name": "LA Clippers at Toronto Raptors",
-        "shortName": "LAC @ TOR",
-        "date": "2027-01-02T00:30Z",
+        "id": "401910244",
+        "name": "Miami Heat at New Orleans Pelicans",
+        "shortName": "MIA @ NO",
+        "date": "2027-01-03T00:00Z",
         "state": "pre",
-        "status": "1/1 - 7:30 PM EST",
+        "status": "1/2 - 7:00 PM EST",
         "completed": false,
         "home": {
-          "id": "28",
-          "abbr": "TOR",
-          "name": "Toronto Raptors",
+          "id": "3",
+          "abbr": "NO",
+          "name": "New Orleans Pelicans",
           "score": "0"
         },
         "away": {
-          "id": "12",
-          "abbr": "LAC",
-          "name": "LA Clippers",
+          "id": "14",
+          "abbr": "MIA",
+          "name": "Miami Heat",
           "score": "0"
         }
       },
       {
-        "id": "401910238",
-        "name": "Philadelphia 76ers at Milwaukee Bucks",
-        "shortName": "PHI @ MIL",
-        "date": "2027-01-02T01:00Z",
+        "id": "401910245",
+        "name": "Dallas Mavericks at Atlanta Hawks",
+        "shortName": "DAL @ ATL",
+        "date": "2027-01-03T00:30Z",
         "state": "pre",
-        "status": "1/1 - 8:00 PM EST",
+        "status": "1/2 - 7:30 PM EST",
         "completed": false,
         "home": {
-          "id": "15",
-          "abbr": "MIL",
-          "name": "Milwaukee Bucks",
-          "score": "0"
-        },
-        "away": {
-          "id": "20",
-          "abbr": "PHI",
-          "name": "Philadelphia 76ers",
-          "score": "0"
-        }
-      },
-      {
-        "id": "401910239",
-        "name": "Dallas Mavericks at Houston Rockets",
-        "shortName": "DAL @ HOU",
-        "date": "2027-01-02T01:30Z",
-        "state": "pre",
-        "status": "1/1 - 8:30 PM EST",
-        "completed": false,
-        "home": {
-          "id": "10",
-          "abbr": "HOU",
-          "name": "Houston Rockets",
+          "id": "1",
+          "abbr": "ATL",
+          "name": "Atlanta Hawks",
           "score": "0"
         },
         "away": {
@@ -108,17 +108,101 @@
         }
       },
       {
-        "id": "401910240",
-        "name": "Boston Celtics at Utah Jazz",
-        "shortName": "BOS @ UTAH",
-        "date": "2027-01-02T02:30Z",
+        "id": "401910246",
+        "name": "Los Angeles Lakers at Chicago Bulls",
+        "shortName": "LAL @ CHI",
+        "date": "2027-01-03T01:00Z",
         "state": "pre",
-        "status": "1/1 - 9:30 PM EST",
+        "status": "1/2 - 8:00 PM EST",
         "completed": false,
         "home": {
+          "id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Bulls",
+          "score": "0"
+        },
+        "away": {
+          "id": "13",
+          "abbr": "LAL",
+          "name": "Los Angeles Lakers",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401910247",
+        "name": "Utah Jazz at Oklahoma City Thunder",
+        "shortName": "UTAH @ OKC",
+        "date": "2027-01-03T01:00Z",
+        "state": "pre",
+        "status": "1/2 - 8:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "25",
+          "abbr": "OKC",
+          "name": "Oklahoma City Thunder",
+          "score": "0"
+        },
+        "away": {
           "id": "26",
           "abbr": "UTAH",
           "name": "Utah Jazz",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401910248",
+        "name": "Brooklyn Nets at Golden State Warriors",
+        "shortName": "BKN @ GS",
+        "date": "2027-01-03T01:30Z",
+        "state": "pre",
+        "status": "1/2 - 8:30 PM EST",
+        "completed": false,
+        "home": {
+          "id": "9",
+          "abbr": "GS",
+          "name": "Golden State Warriors",
+          "score": "0"
+        },
+        "away": {
+          "id": "17",
+          "abbr": "BKN",
+          "name": "Brooklyn Nets",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401910249",
+        "name": "Sacramento Kings at Phoenix Suns",
+        "shortName": "SAC @ PHX",
+        "date": "2027-01-03T02:00Z",
+        "state": "pre",
+        "status": "1/2 - 9:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "21",
+          "abbr": "PHX",
+          "name": "Phoenix Suns",
+          "score": "0"
+        },
+        "away": {
+          "id": "23",
+          "abbr": "SAC",
+          "name": "Sacramento Kings",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401910250",
+        "name": "Boston Celtics at Portland Trail Blazers",
+        "shortName": "BOS @ POR",
+        "date": "2027-01-03T03:00Z",
+        "state": "pre",
+        "status": "1/2 - 10:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "22",
+          "abbr": "POR",
+          "name": "Portland Trail Blazers",
           "score": "0"
         },
         "away": {
@@ -129,40 +213,168 @@
         }
       }
     ],
-    "nhl": [
+    "nfl": [
       {
-        "id": "401893042",
-        "name": "Florida Panthers at Nashville Predators",
-        "shortName": "FLA @ NSH",
-        "date": "2027-01-01T19:00Z",
-        "state": "in",
-        "status": "End of 1st",
+        "id": "401873160",
+        "name": "Washington Commanders at Jacksonville Jaguars",
+        "shortName": "WSH @ JAX",
+        "date": "2027-01-02T21:30Z",
+        "state": "pre",
+        "status": "1/2 - 4:30 PM EST",
         "completed": false,
         "home": {
-          "id": "27",
-          "abbr": "NSH",
-          "name": "Nashville Predators",
-          "score": "3"
+          "id": "30",
+          "abbr": "JAX",
+          "name": "Jacksonville Jaguars",
+          "score": "0"
         },
         "away": {
+          "id": "28",
+          "abbr": "WSH",
+          "name": "Washington Commanders",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401873158",
+        "name": "Kansas City Chiefs at Los Angeles Chargers",
+        "shortName": "KC @ LAC",
+        "date": "2027-01-03T01:00Z",
+        "state": "pre",
+        "status": "1/2 - 8:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "24",
+          "abbr": "LAC",
+          "name": "Los Angeles Chargers",
+          "score": "0"
+        },
+        "away": {
+          "id": "12",
+          "abbr": "KC",
+          "name": "Kansas City Chiefs",
+          "score": "0"
+        }
+      }
+    ],
+    "nhl": [
+      {
+        "id": "401893048",
+        "name": "Montreal Canadiens at Florida Panthers",
+        "shortName": "MTL @ FLA",
+        "date": "2027-01-02T18:00Z",
+        "state": "in",
+        "status": "13:57 - 1st",
+        "completed": false,
+        "home": {
           "id": "26",
           "abbr": "FLA",
           "name": "Florida Panthers",
           "score": "2"
+        },
+        "away": {
+          "id": "10",
+          "abbr": "MTL",
+          "name": "Montreal Canadiens",
+          "score": "0"
         }
       },
       {
-        "id": "401893043",
-        "name": "Boston Bruins at Chicago Blackhawks",
-        "shortName": "BOS @ CHI",
-        "date": "2027-01-01T20:00Z",
+        "id": "401893047",
+        "name": "Edmonton Oilers at Detroit Red Wings",
+        "shortName": "EDM @ DET",
+        "date": "2027-01-02T20:30Z",
         "state": "pre",
-        "status": "1/1 - 3:00 PM EST",
+        "status": "1/2 - 3:30 PM EST",
         "completed": false,
         "home": {
-          "id": "4",
-          "abbr": "CHI",
-          "name": "Chicago Blackhawks",
+          "id": "5",
+          "abbr": "DET",
+          "name": "Detroit Red Wings",
+          "score": "0"
+        },
+        "away": {
+          "id": "6",
+          "abbr": "EDM",
+          "name": "Edmonton Oilers",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893049",
+        "name": "Buffalo Sabres at Tampa Bay Lightning",
+        "shortName": "BUF @ TB",
+        "date": "2027-01-03T00:00Z",
+        "state": "pre",
+        "status": "1/2 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "20",
+          "abbr": "TB",
+          "name": "Tampa Bay Lightning",
+          "score": "0"
+        },
+        "away": {
+          "id": "2",
+          "abbr": "BUF",
+          "name": "Buffalo Sabres",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893050",
+        "name": "Ottawa Senators at Washington Capitals",
+        "shortName": "OTT @ WSH",
+        "date": "2027-01-03T00:00Z",
+        "state": "pre",
+        "status": "1/2 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "23",
+          "abbr": "WSH",
+          "name": "Washington Capitals",
+          "score": "0"
+        },
+        "away": {
+          "id": "14",
+          "abbr": "OTT",
+          "name": "Ottawa Senators",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893051",
+        "name": "Nashville Predators at Carolina Hurricanes",
+        "shortName": "NSH @ CAR",
+        "date": "2027-01-03T00:00Z",
+        "state": "pre",
+        "status": "1/2 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "7",
+          "abbr": "CAR",
+          "name": "Carolina Hurricanes",
+          "score": "0"
+        },
+        "away": {
+          "id": "27",
+          "abbr": "NSH",
+          "name": "Nashville Predators",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893052",
+        "name": "Boston Bruins at Columbus Blue Jackets",
+        "shortName": "BOS @ CBJ",
+        "date": "2027-01-03T00:00Z",
+        "state": "pre",
+        "status": "1/2 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "29",
+          "abbr": "CBJ",
+          "name": "Columbus Blue Jackets",
           "score": "0"
         },
         "away": {
@@ -173,17 +385,101 @@
         }
       },
       {
-        "id": "401893044",
-        "name": "New Jersey Devils at Anaheim Ducks",
-        "shortName": "NJ @ ANA",
-        "date": "2027-01-01T21:00Z",
+        "id": "401893053",
+        "name": "St. Louis Blues at Minnesota Wild",
+        "shortName": "STL @ MIN",
+        "date": "2027-01-03T00:00Z",
         "state": "pre",
-        "status": "1/1 - 4:00 PM EST",
+        "status": "1/2 - 7:00 PM EST",
         "completed": false,
         "home": {
-          "id": "25",
-          "abbr": "ANA",
-          "name": "Anaheim Ducks",
+          "id": "30",
+          "abbr": "MIN",
+          "name": "Minnesota Wild",
+          "score": "0"
+        },
+        "away": {
+          "id": "19",
+          "abbr": "STL",
+          "name": "St. Louis Blues",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893054",
+        "name": "Calgary Flames at Winnipeg Jets",
+        "shortName": "CGY @ WPG",
+        "date": "2027-01-03T00:00Z",
+        "state": "pre",
+        "status": "1/2 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "28",
+          "abbr": "WPG",
+          "name": "Winnipeg Jets",
+          "score": "0"
+        },
+        "away": {
+          "id": "3",
+          "abbr": "CGY",
+          "name": "Calgary Flames",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893055",
+        "name": "Toronto Maple Leafs at San Jose Sharks",
+        "shortName": "TOR @ SJ",
+        "date": "2027-01-03T00:00Z",
+        "state": "pre",
+        "status": "1/2 - 7:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "18",
+          "abbr": "SJ",
+          "name": "San Jose Sharks",
+          "score": "0"
+        },
+        "away": {
+          "id": "21",
+          "abbr": "TOR",
+          "name": "Toronto Maple Leafs",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893056",
+        "name": "Chicago Blackhawks at Dallas Stars",
+        "shortName": "CHI @ DAL",
+        "date": "2027-01-03T01:00Z",
+        "state": "pre",
+        "status": "1/2 - 8:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "9",
+          "abbr": "DAL",
+          "name": "Dallas Stars",
+          "score": "0"
+        },
+        "away": {
+          "id": "4",
+          "abbr": "CHI",
+          "name": "Chicago Blackhawks",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893057",
+        "name": "New Jersey Devils at Los Angeles Kings",
+        "shortName": "NJ @ LA",
+        "date": "2027-01-03T02:00Z",
+        "state": "pre",
+        "status": "1/2 - 9:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "8",
+          "abbr": "LA",
+          "name": "Los Angeles Kings",
           "score": "0"
         },
         "away": {
@@ -194,44 +490,65 @@
         }
       },
       {
-        "id": "401893045",
-        "name": "Philadelphia Flyers at San Jose Sharks",
-        "shortName": "PHI @ SJ",
-        "date": "2027-01-01T21:00Z",
+        "id": "401893058",
+        "name": "Vancouver Canucks at Utah Mammoth",
+        "shortName": "VAN @ UTA",
+        "date": "2027-01-03T03:00Z",
         "state": "pre",
-        "status": "1/1 - 4:00 PM EST",
+        "status": "1/2 - 10:00 PM EST",
         "completed": false,
         "home": {
-          "id": "18",
-          "abbr": "SJ",
-          "name": "San Jose Sharks",
+          "id": "129764",
+          "abbr": "UTA",
+          "name": "Utah Mammoth",
           "score": "0"
         },
         "away": {
-          "id": "15",
-          "abbr": "PHI",
-          "name": "Philadelphia Flyers",
+          "id": "22",
+          "abbr": "VAN",
+          "name": "Vancouver Canucks",
           "score": "0"
         }
       },
       {
-        "id": "401893046",
-        "name": "Minnesota Wild at Pittsburgh Penguins",
-        "shortName": "MIN @ PIT",
-        "date": "2027-01-01T23:00Z",
+        "id": "401893059",
+        "name": "Colorado Avalanche at Vegas Golden Knights",
+        "shortName": "COL @ VGK",
+        "date": "2027-01-03T03:00Z",
         "state": "pre",
-        "status": "1/1 - 6:00 PM EST",
+        "status": "1/2 - 10:00 PM EST",
         "completed": false,
         "home": {
-          "id": "16",
-          "abbr": "PIT",
-          "name": "Pittsburgh Penguins",
+          "id": "37",
+          "abbr": "VGK",
+          "name": "Vegas Golden Knights",
           "score": "0"
         },
         "away": {
-          "id": "30",
-          "abbr": "MIN",
-          "name": "Minnesota Wild",
+          "id": "17",
+          "abbr": "COL",
+          "name": "Colorado Avalanche",
+          "score": "0"
+        }
+      },
+      {
+        "id": "401893060",
+        "name": "New York Islanders at Seattle Kraken",
+        "shortName": "NYI @ SEA",
+        "date": "2027-01-03T03:00Z",
+        "state": "pre",
+        "status": "1/2 - 10:00 PM EST",
+        "completed": false,
+        "home": {
+          "id": "124292",
+          "abbr": "SEA",
+          "name": "Seattle Kraken",
+          "score": "0"
+        },
+        "away": {
+          "id": "12",
+          "abbr": "NYI",
+          "name": "New York Islanders",
           "score": "0"
         }
       }
